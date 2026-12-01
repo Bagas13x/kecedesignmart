@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>KeceDESAINMart - Stiker Sangar</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Strip peringatan -->
+  <div class="hazard" aria-hidden="true"></div>
+
+  <div class="wrap">
+
+    <!-- Header -->
+    <header>
+      <div class="logo">KECE<b>DESAIN</b>MART</div>
+      <button class="cartbtn" id="openCart">KERANJANG <span class="badge" id="count">0</span></button>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <p class="tag">// STIKER VINIL ANTI AIR</p>
+        <h1>TEMPEL <span>SANGARMU</span> DI MANA SAJA.</h1>
+        <p class="lead">Desain berani buatan lokal. Tahan hujan, tahan panas, tahan cuci. Cocok untuk helm, tangki motor, laptop, dan botol minum.</p>
+        <a class="cta" href="#katalog">LIHAT KOLEKSI</a>
+      </div>
+
+      <div class="pile" aria-hidden="true">
+        <div class="st st-1">💀</div>
+        <div class="st st-2">⚡</div>
+        <div class="st st-3">🏍️</div>
+        <div class="st st-4">🔥</div>
+      </div>
+    </section>
+
+    <!-- Statistik singkat -->
+    <section class="stats">
+      <div><strong>6 cm</strong><span>Ukuran die-cut</span></div>
+      <div><strong>100%</strong><span>Vinil anti air</span></div>
+      <div><strong>Rp5.000</strong><span>Per stiker</span></div>
+    </section>
+
+    <!-- Katalog -->
+    <section id="katalog">
+      <h2>KOLEKSI</h2>
+      <div class="bar" id="filters" role="group" aria-label="Filter kategori"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <!-- Info -->
+    <section class="info">
+      <div>
+        <h3>01 / ANTI AIR</h3>
+        <p>Vinil dengan laminasi glossy, tahan cuci dan tahan panas.</p>
+      </div>
+      <div>
+        <h3>02 / POTONG PRESISI</h3>
+        <p>Setiap stiker die-cut mengikuti bentuk gambar, ukuran sekitar 6 cm.</p>
+      </div>
+      <div>
+        <h3>03 / ORDER VIA WA</h3>
+        <p>Pilih stiker, kirim keranjang, lalu kami konfirmasi ongkir dan pembayaran.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>© 2026 KECEDESAINMART. DIBUAT DI INDONESIA.</footer>
+
+  <!-- Keranjang -->
+  <aside class="drawer" id="drawer" aria-label="Keranjang belanja">
+    <button class="close" id="closeCart" aria-label="Tutup keranjang">✕</button>
+    <h2>KERANJANG</h2>
+    <div class="lines" id="lines"></div>
+    <div class="total">
+      <span>TOTAL</span>
+      <span id="total">Rp0</span>
+    </div>
+    <a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">PESAN VIA WHATSAPP</a>
+  </aside>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
